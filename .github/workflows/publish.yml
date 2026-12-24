@@ -86,9 +86,9 @@ jobs:
           IS_RELEASE: ${{ github.event_name == 'release' }}
         run: |
           if [ "$IS_RELEASE" = "true" ]; then
-            npm publish "dist-pack/$TARBALL" --provenance --access public --ignore-scripts
+            npm publish "./dist-pack/$TARBALL" --provenance --access public --ignore-scripts
           else
-            npm publish "dist-pack/$TARBALL" --dry-run --access public --ignore-scripts
+            npm publish "./dist-pack/$TARBALL" --dry-run --access public --ignore-scripts
           fi
 
   # Job 3: the only job with repo write access. It runs no dependency code
