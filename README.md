@@ -6,7 +6,7 @@
 SignalK server plugin that publishes stock, index, FX and cryptocurrency prices.
 Data comes from Yahoo Finance's public chart endpoint: **free, no API key, no signup**.
 
-![Garmin displays showing BTC, ETH and S&P 500 prices](screenshots/garmin-display.jpg)
+<img src="screenshots/garmin-display.jpg" alt="Garmin displays showing BTC, ETH and S&P 500 prices" width="300">
 
 ## Configuration
 
