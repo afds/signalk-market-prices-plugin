@@ -15,8 +15,14 @@
     "test": "vitest run",
     "prepublishOnly": "tsc"
   },
+  "signalk": {
+    "screenshots": [
+      "screenshots/garmin-display.jpg"
+    ]
+  },
   "files": [
-    "plugin"
+    "plugin",
+    "screenshots"
   ],
   "devDependencies": {
     "@signalk/server-api": "^2.24.0",
