@@ -1,6 +1,6 @@
 {
   "name": "signalk-market-prices-plugin",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "SignalK plugin that publishes stock and cryptocurrency prices",
   "main": "plugin/index.js",
   "keywords": [
