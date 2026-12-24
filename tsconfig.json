@@ -4,6 +4,7 @@
     "module": "commonjs",
     "outDir": "./plugin",
     "rootDir": "./src",
+    "types": ["node"],
     "esModuleInterop": true,
     "strict": true,
     "skipLibCheck": true
