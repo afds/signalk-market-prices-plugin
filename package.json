@@ -1,0 +1,38 @@
+{
+  "name": "signalk-market-prices",
+  "version": "0.1.0",
+  "description": "SignalK plugin that publishes stock and cryptocurrency prices (via Yahoo Finance, no API key) under environment.markets.*",
+  "main": "plugin/index.js",
+  "keywords": [
+    "signalk-node-server-plugin",
+    "signalk-category-utility",
+    "signalk"
+  ],
+  "license": "Apache-2.0",
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "prepublishOnly": "tsc"
+  },
+  "files": [
+    "plugin"
+  ],
+  "devDependencies": {
+    "@signalk/server-api": "^2.24.0",
+    "@types/node": "^22.19.15",
+    "typescript": "^5.9.3",
+    "vitest": "^4.1.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/afds/signalk-market-prices-plugin.git"
+  },
+  "bugs": {
+    "url": "https://github.com/afds/signalk-market-prices-plugin/issues"
+  },
+  "homepage": "https://github.com/afds/signalk-market-prices-plugin#readme",
+  "engines": {
+    "node": ">=18"
+  }
+}
