@@ -1,5 +1,8 @@
 # signalk-market-prices-plugin
 
+[![npm version](https://img.shields.io/npm/v/signalk-market-prices-plugin.svg)](https://www.npmjs.com/package/signalk-market-prices-plugin)
+[![npm downloads](https://img.shields.io/npm/dm/signalk-market-prices-plugin.svg)](https://www.npmjs.com/package/signalk-market-prices-plugin)
+
 SignalK server plugin that publishes stock, index, FX and cryptocurrency prices.
 Data comes from Yahoo Finance's public chart endpoint: **free, no API key, no signup**.
 
