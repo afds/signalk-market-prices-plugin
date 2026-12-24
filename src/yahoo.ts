@@ -9,7 +9,7 @@ export type FetchLike = typeof fetch
 
 export async function fetchQuote(symbol: string, f: FetchLike = fetch): Promise<Quote> {
   const res = await f(chartUrl(symbol), {
-    headers: { 'User-Agent': 'Mozilla/5.0 (compatible; signalk-market-prices)' },
+    headers: { 'User-Agent': 'Mozilla/5.0 (compatible; signalk-market-prices-plugin)' },
     signal: AbortSignal.timeout(15_000)
   })
   // Yahoo returns a JSON error body for unknown symbols (HTTP 404), so try to

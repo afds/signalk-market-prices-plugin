@@ -1,5 +1,5 @@
 {
-  "name": "signalk-market-prices",
+  "name": "signalk-market-prices-plugin",
   "version": "0.1.0",
   "description": "SignalK plugin that publishes stock and cryptocurrency prices (via Yahoo Finance, no API key) under environment.markets.*",
   "main": "plugin/index.js",

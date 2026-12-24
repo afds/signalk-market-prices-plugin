@@ -72,7 +72,7 @@ module.exports = (app: ServerAPI): Plugin => {
   }
 
   const plugin: Plugin = {
-    id: 'signalk-market-prices',
+    id: 'signalk-market-prices-plugin',
     name: 'Market prices (stocks & crypto)',
     description: 'Publishes stock and cryptocurrency prices under environment.markets.*',
     schema: () => CONFIG_SCHEMA as any,

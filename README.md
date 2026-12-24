@@ -1,4 +1,4 @@
-# signalk-market-prices
+# signalk-market-prices-plugin
 
 SignalK server plugin that publishes stock, index, FX and cryptocurrency prices.
 Data comes from Yahoo Finance's public chart endpoint: **free, no API key, no signup**.
